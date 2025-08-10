@@ -15,4 +15,20 @@ public class HelloController {
     public String hello2() {
         return "提交测试";
     }
+
+    public static void main(String[] args) {
+
+
+
+
+
+
+
+
+
+
+
+    }
+
+
 }

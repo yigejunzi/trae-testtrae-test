@@ -1,2 +1,9 @@
+
+
 server:
   port: 9090
+
+spring:
+  elasticsearch:
+    rest:
+      uris: http://localhost:9200
